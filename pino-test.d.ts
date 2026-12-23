@@ -10,7 +10,7 @@ import type { Transform } from 'stream'
  *
  * @returns A stream.
  */
-declare function sink ({ destroyOnError, emitErrorEvent }?: { destroyOnError?: boolean, emitErrorEvent?: boolean }): Transform
+declare function sink (options?: { destroyOnError?: boolean, emitErrorEvent?: boolean }): Transform
 
 /**
  * Assert that a single log is expected.
